@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Tue Apr 28 19:36:25 CST 2026:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.14.2.0 - (???): instance a816c00e-019d-d6e1-541e-00000d58c528 
+on database directory C:\Users\nahop\OneDrive\Documentos\Uni\Progra C-S\ProyectoFinal\FidnessGymNB\fidness_db with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@3f99bd52 
+Loaded from file:/C:/Users/nahop/OneDrive/Documentos/Uni/Progra%20C-S/ProyectoFinal/FidnessGymNB/lib/derby.jar
+java.vendor=Oracle Corporation
+java.runtime.version=21.0.8+12-LTS-250
+user.dir=C:\Users\nahop\OneDrive\Documentos\Uni\Progra C-S\ProyectoFinal\FidnessGymNB
+os.name=Windows 11
+os.arch=amd64
+os.version=10.0
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
